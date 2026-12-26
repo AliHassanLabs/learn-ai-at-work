@@ -10,6 +10,8 @@ Every step from 01 to 27 ends with practice questions in the style of the CCAO-F
 
 The practice questions aren't graded, and nothing from the session goes in your submission unless you want to keep the score.
 
+**Without Claude:** every step's questions also have [their own page](https://panaversity.github.io/learn-ai-at-work/practice/), and so do Mock A and Mock B. A case stays on the screen beside its questions, and you see the answer and the reasons after each one (in a mock, only at the end). Use the page to answer, and the skill when you want an explanation, more questions or the book's quizzes.
+
 ## Install it (once, in Step 00)
 
 It comes ready to install, beside the work-checker skill: `skills/practice-questions-skill.zip` in your bootcamp folder. Don't unzip it. It is also already installed for the Code tab and Claude Code, in `.claude/skills/practice-questions/`, so there you upload nothing. Install it the same way ([Step 00, A7a](../step-00-readiness-check/README.md#then-your-claude-project)): **Plugins → Add → Upload plugin** in the Claude Desktop sidebar (or **Customize → Skills → + → Create skill → Upload a skill**), with **Create and edit files** on in **Settings → Capabilities**. To test it, type `Use the practice-questions skill to tell me how many questions step 03 has.`: it should say 15, two of them asking for two answers.
@@ -32,7 +34,7 @@ A class runs each of its steps' questions in turn (class 4 is steps 06 and 07), 
 
 To carry on from where you stopped: `… for my step 05 questions, from question 8.` Answer with the letter, or two letters for a "Choose two" question. Ask anything you didn't follow before you go on.
 
-**Mock exams (step 27) run as a timed sitting.** Type `Use the practice-questions skill to run Mock A.` It starts a 120-minute clock and shows the 70 questions one at a time, recording each answer in `step-27-timed-practice/work/mock/my-answers.md` with no verdict and no help, not even what a word means. You can skip a question and come back, or change an answer, until you finish. Then you get your score by domain, and it takes you through every question you missed: the right answer, why, why yours wasn't, and anything you want to ask, including the questions you noted during the sitting. Each mock is sat once. (Sat it on paper instead? Give the skill your answers and it scores them and goes through the ones you missed.)
+**Mock exams (step 27) run as a timed sitting.** Type `Use the practice-questions skill to run Mock A.` It starts a 120-minute clock and shows the 70 questions one at a time, recording each answer in `step-27-timed-practice/work/mock/my-answers.md` with no verdict and no help, not even what a word means. You can skip a question and come back, or change an answer, until you finish. Then you get your score by domain, and it takes you through every question you missed: the right answer, why, why yours wasn't, and anything you want to ask, including the questions you noted during the sitting. Each mock is sat once. (Sat it on [its own page](https://panaversity.github.io/learn-ai-at-work/practice/) or on paper instead? Give the skill your answers and it scores them and goes through the ones you missed.)
 
 ## More questions and more mocks
 
