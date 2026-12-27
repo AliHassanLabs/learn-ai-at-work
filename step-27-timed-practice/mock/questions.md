@@ -375,7 +375,7 @@ What will make the plans reliable? *Choose one.*
 - **C.** After Friday, for the models that stay
 - **D.** Today, for all the models in one run
 
-**38.** It is Monday. From the models that stay, Claude has picked those that get size advice. Giulia has one sitting to compare its counts with the notes. Which models should come first? *Choose one.*
+**38.** Claude has picked the models that get size advice. Giulia has one sitting to compare its counts with the notes. Which models should come first? *Choose one.*
 
 - **A.** Those with four or five notes on size
 - **B.** A sample of 50, drawn by chance

@@ -206,7 +206,7 @@ What should the team do first? *Choose one.*
 - **C.** "Read the tender and the two changes with great care."
 - **D.** "If two documents differ, stop and ask me which one counts."
 
-**22.** The brief now says that a change wins. In new chats, Claude still takes the old opening hours now and then. What cures this best? *Choose one.*
+**22.** Kabo's brief is clear and complete. Still, Claude takes the old opening hours in new chats now and then. What cures this best? *Choose one.*
 
 - **A.** Take the tender out of the project, and leave the two changes in
 - **B.** Use a model that can hold the tender and the changes at once
