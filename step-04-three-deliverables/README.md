@@ -263,7 +263,7 @@ The oldest invoice is INV-4141 (Harbourline), **72** days overdue, in the 61 to 
 >
 > **Constraints**
 >
-> 1. The sales total counts only what was sold. Returned tiles are shown on a line of their own, which Hela types in later.
+> 1. The sales total counts only what was sold. Returned tiles will get a line of their own later. Claude hasn't had their file yet.
 > 2. The owner keeps the doc beside the phone. When a shop calls, the owner looks up how its kind of tile has sold.
 > 3. The bank keeps each month's report in its records, and there it must stay as it was.
 
@@ -418,7 +418,7 @@ Which two sentences should be deleted from the memo? *Choose two.*
 
 **1. B.** The sales file has already been compared with the invoices, line by line. So it is the source that Hela can trust, and it shows which total is wrong. (A) is right when nobody has checked the file. Here it repeats Monday's work. (C) gets one more claim from the app that made both totals. (D) makes the two agree, but both can then be wrong. Nothing shows that the doc is right. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables, "Check before you call it done"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/#check-before-you-call-it-done)
 
-**2. B.** The file holds only sales, and Hela has checked every line of it. So the sheet's total is too high by 6,200 dinars, and a sale that is counted twice would explain this. (A) brings the right number, but the mistake stays in the sheet. The lines and the total would no longer agree. (C) was done on Monday, and all lines were right. It can't explain the difference. (D) is right when the returned tiles are in the same file, as minus amounts. Here they are in a file of their own. *Domain 2: Output Evaluation and Quality Control. Read:* [Data, "How to trust a number"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/#how-to-trust-a-number)
+**2. B.** The file holds only sales, and Hela has checked every line of it. So the sheet's total is too high by 6,200 dinars, and a sale that is counted twice would explain this. (A) brings the right number, but the mistake stays in the sheet. The lines and the total would no longer agree. (C) was done on Monday, and all lines were right. It can't explain the difference. (D) is right when the returned tiles are in the same file, as minus amounts. Here they are in a file of their own, and Claude hasn't had it yet (constraint 1). *Domain 2: Output Evaluation and Quality Control. Read:* [Data, "How to trust a number"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/#how-to-trust-a-number)
 
 **3. C.** The report must stay as it was in the bank's records (constraint 3). A PDF is a fixed copy, so it doesn't change when Hela goes on working on the slides. (A) suits a reader who works on the text with Hela. The bank only keeps the report. (B) is right when the bank should always see the newest state. Here the page behind the link could change later. (D) is also a copy, but it is made to be edited. A PDF is the usual form for something that must stay as it is. *Domain 3: Capability, Model, and Context Selection. Read:* [Build Something, "Artifact, file, connected app or website?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/#artifact-file-connected-app-or-website)
 
